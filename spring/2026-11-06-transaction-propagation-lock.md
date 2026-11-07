@@ -46,4 +46,5 @@ public void markFailed(UUID jobId) {
 public void saveErrorLog(UUID jobId, String msg) {
     errorLogRepository.save(new JobErrorLog(jobId, msg));
 }
+
 ```
