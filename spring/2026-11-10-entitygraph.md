@@ -1,7 +1,7 @@
 # @EntityGraph
 - fetch join과 다르게 JPQL을 쓰지 않고 쿼리 한 번에 값을 같이 가져오는 어노테이션.
   attributePaths에 같이 가져올 필드 이름을 적음.
-- fetch join은 INNER, @EntityGraph는 LEFT OUTER 방식을 사용. 
+- fetch join은 기본이 INNER, @EntityGraph는 LEFT OUTER 방식을 사용. 
   양쪽 테이블에 짝이 없는 행을 없애는지 null로 남기는지의 차이.
 - 내 프로젝트는 fetch join 방식이라 작성자가 null인 동화는 목록에서 빠짐.
 
